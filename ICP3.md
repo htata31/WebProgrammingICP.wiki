@@ -34,6 +34,12 @@
 ### Page
 ![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rwd1.PNG)
 
+### Page with Green color font
+![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rwd3.PNG)
+
+### Page with Red color font
+![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rwd4.PNG)
+
 ### Resized page
 ![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rwd2.PNG)
 
