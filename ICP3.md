@@ -1,15 +1,15 @@
-## Web Programming Icp1
+### Web Programming Icp1
 
-## Name: Harish Tata
+### Name: Harish Tata
 
-## ID:35
+### ID:35
 
 
 ***
 
 # Task1
-## 1. Rock-Paper-Scissors
-## Build the game of rock paper scissors using JavaScript. 
+### 1. Rock-Paper-Scissors
+### Build the game of rock paper scissors using JavaScript. 
 ### Home Page 
 ![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rps1.PNG)
 
