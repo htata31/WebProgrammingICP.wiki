@@ -29,16 +29,10 @@
 * Replace the content of headings App1,App2,App3,App4 with suitable headings of your projects & provide their github links in the corresponding links
 * Make all the elements in the page responsive & align its content as shown in the output sample with the aforementioned using bootstrap.
 * Put the Font present in fonts.google.com(Candara is used in this Page).
-* Two  colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text content in the mockup.
+* Two colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text content in the mockup.
 
 ### Page
 ![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rwd1.PNG)
-
-### Page with Green color font
-![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rwd3.PNG)
-
-### Page with Red color font
-![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rwd4.PNG)
 
 ### Resized page
 ![](https://github.com/htata31/WebProgrammingICP/blob/master/ICP3/Docs/rwd2.PNG)
