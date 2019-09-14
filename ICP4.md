@@ -29,6 +29,7 @@ Following the user's account details is displayed when any user is searched by u
 * Number of repositories 
 * Following 
 * List of repos
+
 ## Output
 
 ## Task 1
